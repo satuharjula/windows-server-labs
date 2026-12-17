@@ -55,18 +55,17 @@ Lab work from the Windows Servers course at Haaga-Helia University of Applied Sc
 
 ## Reports  
 
-Azure Lab and Remote Desktop  
-Hyper-V, virtual switch and NAT  
-DHCP and networking concepts  
-Server template and Sysprep  
-Domain Controller  
-File server and shares  
-DNS  
-Active Directory  
-Share permissions and Group Policy  
-Group Policy Modeling  
-IIS, HTTP and FTP  
-Joining a workstation to the domain  
+- [Azure Lab and Hyper-V](00-azure-lab-and-hyper-v.md)
+- [DHCP and networking concepts](02-dhcp-and-networking-concepts.md)
+- [Server template and Sysprep](03-server-template-and-sysprep.md)
+- [Domain Controller](04-domain-controller.md)
+- [File server and shares](05-file-server-and-shares.md)
+- [DNS](06-dns.md)
+- [Active Directory](07-active-directory.md)
+- [Share permissions and Group Policy](08-share-permissions-and-group-policy.md)
+- [Group Policy Modeling](09-group-policy-modeling.md)
+- [IIS, HTTP and FTP](10-iis-http-and-ftp.md)
+- [Joining a workstation to the domain](11-workstation-domain-join.md)
 
 ## Tools  
 
